@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Lensling</title>
+  <meta name="description" content="Setup help and troubleshooting for Lensling on Android, iOS, macOS, and Windows.">
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="../">
+        <img src="../assets/icon.png" alt="Lensling icon">
+        <span>Lensling</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../#downloads">Downloads</a>
+        <a href="./" aria-current="page">Support</a>
+        <a href="../privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap prose">
+    <h1>Support &amp; Troubleshooting</h1>
+    <p>Need help setting up Lensling or hit a bug? Check the common fixes below or open an issue.</p>
+
+    <h2>Wi-Fi QR pairing does not connect</h2>
+    <ul>
+      <li>Make sure both your phone and computer are on the <strong>same Wi-Fi network</strong> (guest networks and VPNs often block local device-to-device traffic).</li>
+      <li><strong>Windows:</strong> Click the <em>Allow</em> banner in the QR window if Windows Firewall blocks incoming local connections on port <code>8081</code>.</li>
+      <li><strong>macOS:</strong> Allow local network access when macOS prompts for Lensling.</li>
+    </ul>
+
+    <h2>USB connection (Android)</h2>
+    <ul>
+      <li>Enable <strong>Developer Options &rarr; USB Debugging</strong> on your Android phone and approve the RSA prompt when connecting to your computer.</li>
+      <li>Lensling automatically forwards port <code>8080</code> via ADB and connects over USB.</li>
+    </ul>
+
+    <h2>macOS Virtual Camera does not appear in Zoom / Meet / Photo Booth</h2>
+    <ul>
+      <li>Make sure <code>Lensling.app</code> is located inside <code>/Applications</code> (macOS only activates Camera Extensions from <code>/Applications</code>).</li>
+      <li>Open <strong>System Settings &rarr; General &rarr; Login Items &amp; Extensions &rarr; Camera Extensions</strong> and turn on <strong>Lensling Camera</strong>.</li>
+      <li>Quit and reopen your video app (Zoom, Chrome, Photo Booth) after enabling the extension.</li>
+    </ul>
+
+    <h2>Windows SmartScreen warning</h2>
+    <p>Direct Windows downloads may show a SmartScreen prompt on first launch while the app builds reputation. Click <strong>More info &rarr; Run anyway</strong> to open Lensling.</p>
+
+    <h2>Stream stops when the Android screen turns off</h2>
+    <p>Allow Lensling's notification permission so the foreground service stays active in the background, and disable aggressive battery optimization for Lensling in Android Settings if your phone manufacturer restricts background camera apps.</p>
+
+    <h2>Contact</h2>
+    <div class="callout">
+      Report bugs or request features on <a href="https://github.com/SalihKocaturk/lensling-releases/issues">GitHub Issues</a>, or email <a href="mailto:mekelamekili@gmail.com">mekelamekili@gmail.com</a>.
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>&copy; 2026 Salih Kocaturk &middot; Lensling</span>
+      <div class="footer-links">
+        <a href="../">Home</a>
+        <a href="../privacy/">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

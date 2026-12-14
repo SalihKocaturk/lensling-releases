@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lensling — Turn your phone into a low-latency webcam</title>
+  <meta name="description" content="Use your phone camera as a sharp, low-latency floating webcam on macOS and Windows over USB or Wi-Fi. No account, no cloud.">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">
+        <img src="assets/icon.png" alt="Lensling icon">
+        <span>Lensling</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#downloads">Downloads</a>
+        <a href="support/">Support</a>
+        <a href="privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="tally-pill">
+        <span class="tally-dot" aria-hidden="true"></span>
+        <span>v1.0 &middot; Hardware H.264 &middot; Local USB &amp; Wi-Fi</span>
+      </div>
+      <h1>Your phone camera, on your computer.</h1>
+      <p class="lead">
+        Lensling streams hardware-encoded H.264 video from your phone straight to a floating
+        window on Mac or Windows, with automatic Follow Face framing and macOS virtual camera support.
+        Everything stays on your local network or USB cable.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#downloads">Download Lensling</a>
+        <a class="btn" href="support/">Setup guide</a>
+      </div>
+    </section>
+
+    <section class="section" id="downloads">
+      <p class="section-label">Downloads</p>
+      <h2>Get the phone app and desktop receiver</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>Android</h3>
+            <p>Hardware H.264 encoder, background streaming while the screen is off, USB and Wi-Fi QR pairing.</p>
+          </div>
+          <div>
+            <p class="meta">Android 7.0+ (API 24) &middot; com.kocaturksalih.lensling</p>
+            <div class="actions" style="margin-top: 10px;">
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.kocaturksalih.lensling">Google Play</a>
+              <a class="btn" href="https://github.com/SalihKocaturk/lensling-releases/releases/latest">Direct APK</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>macOS</h3>
+            <p>Floating PiP window, GPU H.264 decode, Follow Face &amp; Manual framing, Studio controls, and Lensling virtual camera.</p>
+          </div>
+          <div>
+            <p class="meta">macOS 15+ &middot; Apple Silicon &amp; Intel</p>
+            <div class="actions" style="margin-top: 10px;">
+              <a class="btn btn-primary" href="https://github.com/SalihKocaturk/lensling-releases/releases/latest">Download for macOS</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Windows</h3>
+            <p>Hardware Media Foundation H.264 decode, Follow Face &amp; Studio controls, USB and Wi-Fi QR pairing. Self-contained.</p>
+          </div>
+          <div>
+            <p class="meta">Windows 10 / 11 (x64) &middot; No .NET install needed</p>
+            <div class="actions" style="margin-top: 10px;">
+              <a class="btn btn-primary" href="https://github.com/SalihKocaturk/lensling-releases/releases/latest">Download for Windows</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>iPhone &amp; iPad</h3>
+            <p>AVFoundation &amp; VideoToolbox H.264 streaming over Wi-Fi QR pairing.</p>
+          </div>
+          <div>
+            <p class="meta">iOS 17+ &middot; App Store review upcoming</p>
+            <div class="actions" style="margin-top: 10px;">
+              <span class="btn btn-disabled">Coming soon on App Store</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="section-label">Designed for real calls</p>
+      <div class="features">
+        <div class="feature">
+          <h3>Follow Face framing</h3>
+          <p>Frames your full head naturally with Wide, Medium, and Close presets — or switch to manual pan and zoom anytime.</p>
+        </div>
+        <div class="feature">
+          <h3>True camera off</h3>
+          <p>Press Shift+Cmd+V (or Ctrl+Shift+V) to genuinely release the phone's camera sensor and turn off the privacy indicator.</p>
+        </div>
+        <div class="feature">
+          <h3>100% local, zero cloud</h3>
+          <p>No account, no telemetry, no remote servers. Video travels directly over USB or your local Wi-Fi network.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="section-label">Quick start</p>
+      <ol class="steps">
+        <li>
+          <span class="step-num">1</span>
+          <div>
+            <strong>Install Lensling on your phone and computer</strong>
+            <span>Open Lensling on your phone and allow camera permission.</span>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <div>
+            <strong>Connect over Wi-Fi or USB</strong>
+            <span>Click the QR icon in the desktop window and scan it from the phone's Connect screen — or plug in via USB with USB Debugging enabled.</span>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <div>
+            <strong>Optional: Enable macOS Virtual Camera</strong>
+            <span>Place Lensling.app in /Applications, open it, and approve "Lensling Camera" in System Settings &rarr; Login Items &amp; Extensions &rarr; Camera Extensions.</span>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>&copy; 2026 Salih Kocaturk &middot; Lensling</span>
+      <div class="footer-links">
+        <a href="privacy/">Privacy Policy</a>
+        <a href="support/">Support</a>
+        <a href="https://github.com/SalihKocaturk/lensling-releases/releases">Releases</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
